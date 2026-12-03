@@ -1,0 +1,2 @@
+# Goodmod-mindustry
+Not good
